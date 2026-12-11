@@ -1,5 +1,7 @@
 # 겨울철 인플루엔자와 전국 응급실 이용
 
+[공개 대시보드 열기](https://hsc-class01.github.io/BWJ_Emergency-Health-Ai-agent-with-climate-Infectious/)
+
 2024–2025절기 인플루엔자와 전국 응급실 자원 현황을 비교하는 기본 통계 대시보드입니다. [index.html](index.html)을 내려받아 브라우저에서 열 수 있습니다.
 
 | 항목 | 집계 범위 |
@@ -10,7 +12,7 @@
 
 ## 배포
 
-`index.html`을 진입점으로 사용하는 정적 페이지입니다. GitHub Pages에서 게시 소스의 루트에 파일을 두면 별도 빌드 없이 배포할 수 있습니다.
+GitHub Pages는 `gh-pages` 브랜치의 루트(`/`)에서 `index.html`을 게시합니다. 대시보드 변경 사항을 배포하려면 이 브랜치에 반영합니다.
 
 ## 데이터 출처
 
